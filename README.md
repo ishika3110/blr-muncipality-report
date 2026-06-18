@@ -89,7 +89,7 @@ The dashboard provides an interactive and visually appealing way to monitor muni
 
 ## Dashboard Preview
 
-*(Add your dashboard screenshot here)*
+<img width="1418" height="807" alt="Image" src="https://github.com/user-attachments/assets/ac428980-3d1b-4bbd-bf32-33fd5a2faa05" />
 
 ---
 
